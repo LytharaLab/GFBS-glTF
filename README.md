@@ -323,7 +323,7 @@ state or renderer code, because the synchronized target owns that base layer.
 ## Static Forge block and item models
 
 > [!WARNING]
-> The static model loader in GFBS: glTF 1.6.1 and earlier has several issues and limitations. For the best rendering quality, I recommend using the GFBS: glTF API.
+> The static model loader in all currently released versions of GFBS: glTF has several issues and limitations. For the best rendering quality, I recommend using the GFBS: glTF API instead.
 
 Use the `gfbs_gltf:gltf` geometry loader for glTF or GLB models that should be baked once at
 resource-load time and do not need animation playback:
