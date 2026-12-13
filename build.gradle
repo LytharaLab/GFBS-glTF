@@ -145,6 +145,10 @@ tasks.named('processResources', ProcessResources).configure {
 
     inputs.properties replaceProperties
 
+    from(layout.projectDirectory.file('docs/NOTICE-JglTF.md')) {
+        into 'META-INF'
+    }
+
     filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
         expand replaceProperties + [project: project]
     }

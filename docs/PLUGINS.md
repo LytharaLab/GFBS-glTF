@@ -1,6 +1,6 @@
 # GFBS: glTF plugin development
 
-GFBS: glTF 1.6.2 provides a dependency-aware plugin host and typed extension registry. A plugin is a
+GFBS: glTF 1.6.3 provides a dependency-aware plugin host and typed extension registry. A plugin is a
 logical component, not a JAR boundary: a normal Forge mod may publish one plugin or several plugins
 from the same JAR.
 

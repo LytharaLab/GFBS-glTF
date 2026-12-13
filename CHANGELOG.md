@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.3
+
+- Include the JglTF third-party notice and MIT license in the distributed JARs.
+
 ## 1.6.2
 
 - Add automatic GPU skeletal skinning for built-in opaque and cutout triangles on the vanilla

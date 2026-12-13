@@ -26,8 +26,8 @@ GFBS: glTF loads animated models from Minecraft resources and exposes a reusable
 
 | Component | Version |
 | --- | --- |
-| GFBS: glTF | `1.6.2` |
-| Public API | `1.6.2` |
+| GFBS: glTF | `1.6.3` |
+| Public API | `1.6.3` |
 | Minecraft | `1.20.1` |
 | Minecraft Forge | `47.4.21` |
 | Java | `17` |
@@ -93,7 +93,7 @@ and use the existing skin, morph, visibility, culling, lighting, and resident-ge
 See [Plugin development](docs/PLUGINS.md) for registration, dependencies, lifecycle rules, custom
 extension points, and a non-invasive glow-pass example.
 
-## Scene rendering in 1.6.2
+## Scene rendering
 
 Large scenes use a shared spatial index to select candidate nodes before resolving mutable state.
 Moved and animated subtrees remain candidates even after leaving their authored bounds. Large
@@ -139,7 +139,7 @@ Set-Location GFBS-glTF
 .\gradlew.bat build
 ```
 
-The distributable JAR is `build/libs/gfbs_gltf-1.6.2-all.jar`. It bundles the glTF parser
+The distributable JAR is `build/libs/gfbs_gltf-1.6.3-all.jar`. It bundles the glTF parser
 and its runtime dependencies.
 
 Run the test suite with:
@@ -403,6 +403,10 @@ src/test/java/                                 Unit tests
 ## Acknowledgements
 
 GFBS: glTF draws on and incorporates portions of code from the **ModelLoader** mod by Bilibili creator [洛谔谔](https://space.bilibili.com/3546888156481679), formerly known as `_二千`.
+
+GFBS: glTF bundles JglTF 2.0.4 by Marco Hutter to read glTF assets.
+See the [JglTF third-party notice](docs/NOTICE-JglTF.md) and
+[MIT license](src/main/resources/META-INF/licenses/jgltf/LICENSE).
 
 ## Contributing
 
